@@ -1,0 +1,22 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Frontend workspace containing multiple projects",
+  "private": true,
+  "workspaces": [
+    "workspace/shadcn-ui"
+  ],
+  "scripts": {
+    "dev": "cd workspace/shadcn-ui && pnpm dev",
+    "build": "cd workspace/shadcn-ui && pnpm build",
+    "lint": "cd workspace/shadcn-ui && pnpm lint",
+    "preview": "cd workspace/shadcn-ui && pnpm preview",
+    "install-deps": "cd workspace/shadcn-ui && pnpm install"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.10.0"
+}
