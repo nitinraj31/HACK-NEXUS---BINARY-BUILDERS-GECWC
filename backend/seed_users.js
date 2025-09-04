@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 const User = require('./models/User');
 
-require('dotenv').config({ path: './backend/.env' });
+require('dotenv').config();
 
 async function seedUsers() {
   try {
